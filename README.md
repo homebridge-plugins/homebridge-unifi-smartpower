@@ -1,7 +1,7 @@
 # homebridge-unifi-smartpower
 
 [![NPM Version](https://img.shields.io/npm/v/homebridge-unifi-smartpower.svg)](https://www.npmjs.com/package/homebridge-unifi-smartpower)
-[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/@homebridge-plugins/homebridge-unifi-smartpower.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
 
 # UniFi SmartPower Homebridge Platform Plugin
 
